@@ -1,0 +1,27 @@
+{
+  "name": "mern_final_project",
+  "version": "1.0.0",
+  "description": "MERN Project",
+  "homepage": "https://github.com/Aditipujari10/MERN_final_Project#readme",
+  "bugs": {
+    "url": "https://github.com/Aditipujari10/MERN_final_Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditipujari10/MERN_final_Project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0",
+    "nodemon": "^3.1.11"
+  }
+}
